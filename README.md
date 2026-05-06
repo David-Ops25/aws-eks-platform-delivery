@@ -1,5 +1,9 @@
 # AWS EKS Platform Delivery
 
+[![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/David-Ops25/aws-eks-platform-delivery/releases)
+![AWS EKS](https://img.shields.io/badge/aws-eks-ff9900)
+![CI/CD](https://img.shields.io/badge/cicd-jenkins-d24939)
+
 Production-style EKS deployment repository demonstrating managed Kubernetes operations, cluster provisioning automation, and CI/CD delivery patterns.
 
 ## Scope
